@@ -3943,6 +3943,10 @@
                 "type": "string",
                 "description": "Дата актуальності списку"
               },
+              "firstDate": {
+                "type": "string",
+                "description": "Дата першого завантаження списку"
+              },
               "list_type": {
                 "type": "number",
                 "title": "Тип списку",
